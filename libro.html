@@ -39,6 +39,20 @@
             .book-purchase { grid-template-columns: 1fr; }
             .book-actions .book-button { flex: 1 1 100%; }
         }
+        .reader-intro { font-style: italic; }
+        .reader-translation { font-size: .9rem; }
+        .reader-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-top: 1.25rem; }
+        .reader-review { border-top: 1px solid #333; padding-top: 1rem; overflow-wrap: anywhere; }
+        .reader-review:last-child { grid-column: 1 / -1; }
+        .reader-review h3 { color: var(--blanco); font-size: 1rem; margin: 0 0 .65rem; }
+        .reader-review blockquote { margin: 0; font-style: italic; }
+        .reader-review blockquote p { margin: 0 0 .65rem; }
+        .reader-review .reader-source { margin: .25rem 0; font-size: .9rem; }
+        .reader-amazon a { color: var(--blanco); font-size: .9rem; text-decoration: underline; }
+        .reader-amazon a:focus-visible { outline: 2px solid var(--blanco); outline-offset: 3px; }
+        @media (max-width: 650px) {
+            .reader-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+        }
     </style>
 </head>
 
@@ -94,6 +108,50 @@
             <p><strong>No necesitas ser músico para encontrar tu propia voz.</strong></p>
             <p><em>Quizá no se trate de convertirte en alguien diferente, sino de descubrir todo lo que ya hay en ti.</em></p>
             <p class="book-body-text">Escrito por Iván Marín García, clarinetista profesional con más de tres décadas de experiencia artística en España y Estados Unidos.</p>
+            <section class="book-section reader-section" aria-labelledby="lectura-es">
+                <h2 id="lectura-es">Ecos de la lectura</h2>
+                <p class="reader-intro">Cada lector encuentra en estas páginas su propia resonancia.</p>
+                <div class="reader-grid">
+                    <div class="reader-review">
+                        <h3>Un libro que tiene su propia vibración</h3>
+                        <blockquote>
+                            <p>«No soy músico y, sin embargo, me he sentido plenamente identificada con la manera de entender la vida que transmite su autor.»</p>
+                            <p>«Me quedo con la idea de que, a veces, no necesitamos cambiar tanto nuestra vida como nuestra manera de experimentarla.»</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Helena</strong> · Amazon · Compra verificada</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>Leer para vibrar</h3>
+                        <blockquote>
+                            <p>«No es un libro para darse un atracón, sino para saborearlo despacio si no quieres perderte la mitad.»</p>
+                            <p>«No va de tips mágicos, sino de un mensaje poderoso: todas las respuestas están en ti.»</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Amelia Martinez</strong> · Amazon · Compra verificada</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>¿Por qué recomiendo Vibrar Más Alto?</h3>
+                        <blockquote>
+                            <p>«Empecé Vibrar Más Alto por mi interés como músico y he acabado haciéndome preguntas sobre toda mi vida.»</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Pipo Garcés</strong> · Reseña en Amazon</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>Revelador</h3>
+                        <blockquote>
+                            <p>«Hay elementos invisibles pero reales que conforman, desarrollan y elevan al ser humano en su dimensión integral y humanística que merece la pena explorar.»</p>
+                            <p>«Un libro muy necesario en estos tiempos de superficialidad, velocidad y vanidad.»</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>José Lozano</strong> · Reseña en Amazon</p>
+                    </div>
+                    <div class="reader-review">
+                        <blockquote>
+                            <p>«Un libro que es mas que un libro ,es una luz que ilumina el camino en la busqueda de nuestro mundo interno y la comprension de la relacion entre nosotros y el mundo.»</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Mario Solan</strong> · Comentario en Facebook</p>
+                    </div>
+                </div>
+                <p class="reader-amazon"><a href="https://www.amazon.es/dp/B0HRQYNLN3#customerReviews" hreflang="es">Ver reseñas en Amazon</a></p>
+            </section>
             <section class="book-section" aria-labelledby="compra-es">
                 <h2 id="compra-es">DESCUBRE EL LIBRO</h2>
                 <div class="book-actions book-purchase">
@@ -108,7 +166,7 @@
                 <h2 id="firma-es">UN LIBRO. UNA DEDICATORIA PERSONAL.</h2>
                 <p>Si deseas recibir un ejemplar de <em>Vibrar Más Alto</em> firmado y dedicado, puedes escribirme directamente a través de la sección de contacto de esta web.</p>
                 <p><strong>Será un placer dedicártelo personalmente.</strong></p>
-                <p><em>Ejemplares firmados disponibles próximamente. Envíos exclusivamente dentro de España.</em></p>
+                <p><em>Envíos de ejemplares dedicados exclusivamente dentro de España.</em></p>
                 <a class="book-button" href="contacto.html">Contactar con el autor</a>
             </section>
             <section class="book-section" aria-labelledby="prensa-es">
@@ -128,6 +186,51 @@
             <p><strong>You don't have to be a musician to find your own voice.</strong></p>
             <p><em>Perhaps it's not about becoming someone different, but discovering what is already within you.</em></p>
             <p class="book-body-text">Written by Iván Marín García, a professional clarinetist with more than three decades of artistic experience in Spain and the United States.</p>
+            <section class="book-section reader-section" aria-labelledby="lectura-en">
+                <h2 id="lectura-en">Echoes from Readers</h2>
+                <p class="reader-intro">Every reader finds their own resonance in these pages.</p>
+                <p class="reader-translation">Translated from Spanish. These readers are commenting on the Spanish edition.</p>
+                <div class="reader-grid">
+                    <div class="reader-review">
+                        <h3>A book with a vibration of its own</h3>
+                        <blockquote>
+                            <p>“I’m not a musician, and yet I deeply related to the author’s way of looking at life.”</p>
+                            <p>“What stayed with me is the idea that sometimes it’s how we experience life that needs to change more than life itself.”</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Helena</strong> · Amazon · Verified Purchase</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>Read to resonate</h3>
+                        <blockquote>
+                            <p>“This is a book to savour slowly. If you rush through it, you’ll miss half of what it has to offer.”</p>
+                            <p>“It offers a powerful message in place of quick fixes: all the answers are within you.”</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Amelia Martinez</strong> · Amazon · Verified Purchase</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>Why do I recommend Vibrate Higher?</h3>
+                        <blockquote>
+                            <p>“I started reading Vibrar Más Alto because I’m a musician, and it ended up making me ask questions about my whole life.”</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Pipo Garcés</strong> · Amazon review</p>
+                    </div>
+                    <div class="reader-review">
+                        <h3>Eye-opening</h3>
+                        <blockquote>
+                            <p>“There are unseen but very real things that shape us and help us grow as human beings. They’re worth exploring.”</p>
+                            <p>“A much-needed book in these times of superficiality, haste and vanity.”</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>José Lozano</strong> · Amazon review</p>
+                    </div>
+                    <div class="reader-review">
+                        <blockquote>
+                            <p>“More than a book, it lights the way as we explore our inner world and come to understand our relationship with the world around us.”</p>
+                        </blockquote>
+                        <p class="reader-source"><strong>Mario Solan</strong> · Comment on Facebook</p>
+                    </div>
+                </div>
+                <p class="reader-amazon"><a href="https://www.amazon.es/dp/B0HRQYNLN3#customerReviews" hreflang="es">See reviews on Amazon (in Spanish)</a></p>
+            </section>
             <section class="book-section" aria-labelledby="compra-en">
                 <h2 id="compra-en">DISCOVER THE BOOK</h2>
                 <div class="book-actions book-purchase">
@@ -142,7 +245,7 @@
                 <h2 id="firma-en">A BOOK. A PERSONAL DEDICATION.</h2>
                 <p>If you would like a signed and dedicated copy of <em>Vibrate Higher</em>, you can contact me directly through this website.</p>
                 <p><strong>It would be a pleasure to write a personal dedication for you.</strong></p>
-                <p><em>Signed copies coming soon. Shipping within Spain only.</em></p>
+                <p><em>Personally dedicated copies ship within Spain only.</em></p>
                 <a class="book-button" href="contacto.html">Contact the author</a>
             </section>
             <section class="book-section" aria-labelledby="prensa-en">
