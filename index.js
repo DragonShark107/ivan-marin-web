@@ -57,7 +57,7 @@ animate();
 
 // --- LÓGICA DE CAMBIO DE IDIOMA ---
 const langBtn = document.getElementById('lang-switch');
-let currentLang = localStorage.getItem('prefLang') || 'es';
+let currentLang = localStorage.getItem('prefLang') === 'en' ? 'en' : 'es';
 
 const updateLanguage = (lang) => {
     // 1. Traducir elementos con atributos data-es/data-en
@@ -65,6 +65,9 @@ const updateLanguage = (lang) => {
         el.innerText = el.getAttribute(`data-${lang}`);
     });
     
+    document.documentElement.lang = lang;
+    langBtn.setAttribute('aria-label', lang === 'es' ? 'Read in English' : 'Leer en español');
+
     // 2. Traducir el Título de la pestaña del navegador
     if (lang === 'en') {
         document.title = "Home | Iván Marín García";

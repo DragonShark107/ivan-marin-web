@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Web oficial de Iván Marín García. Clarinetista profesional, guía en procesos humanos e ingeniero de sonido.">
+    <meta name="description" content="Iván Marín García, autor de Vibrar Más Alto y clarinetista. Encuentros con grupos, charlas en diálogo y entrevistas.">
     <title>Inicio | Iván Marín García</title>
     
     <link rel="icon" type="image/x-icon" href="Imagenes/Logo.png">
@@ -24,7 +24,7 @@
 
 <body class="home-body">
 
-    <canvas id="waves-canvas"></canvas>
+    <canvas id="waves-canvas" aria-hidden="true"></canvas>
 
     <header class="home-header">
         <div class="brand">Iván Marín García</div>
@@ -46,6 +46,7 @@
             <a href="proyectos.html" data-es="Proyectos" data-en="Projects">Proyectos</a>
             <a href="obras.html" data-es="Obras" data-en="Works">Obras</a>
             <a href="libro.html" data-es="Libro" data-en="Book">Libro</a>
+            <a href="charlas.html" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
             <a href="medios.html" data-es="Prensa y medios" data-en="Press &amp; Media">Prensa y medios</a>
             <a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a>
             <button id="lang-switch" class="lang-btn">EN</button>
@@ -53,17 +54,18 @@
     </header>
 
     <main class="home-main">
-        <section class="hero-minimal">
+        <section class="hero-minimal" aria-labelledby="hero-title">
             <div class="hero-text">
-                <h1 data-es="Música, Presencia & Coherencia" data-en="Music, Presence & Coherence">Música, Presencia & Coherencia</h1>
-                <p data-es="Clarinetista, autor y docente" data-en="Clarinetist, author and teacher">Clarinetista, autor y docente</p>
-                <p class="hero-tagline" data-es="La música como camino hacia una forma más consciente de aprender, expresarnos y vivir." data-en="Music as a path to a more conscious way of learning, expressing ourselves, and living.">La música como camino hacia una forma más consciente de aprender, expresarnos y vivir.</p>
+                <h1 id="hero-title" data-es="Música, presencia &amp; coherencia" data-en="Music, presence &amp; coherence">Música, presencia &amp; coherencia</h1>
+                <p class="hero-role" data-es="Autor, conferenciante y clarinetista" data-en="Author, speaker and clarinetist">Autor, conferenciante y clarinetista</p>
+                <p class="hero-question" data-es="¿Y si lo que puede transformar tu vida no es lo que haces, sino desde dónde lo haces?" data-en="What if the key to transforming your life isn't what you do, but the place within you from which you do it?">¿Y si lo que puede transformar tu vida no es lo que haces, sino desde dónde lo haces?</p>
                 <div class="cta-container">
-                    <a href="libro.html" class="btn-azul btn-libro" data-es="Descubre Vibrar Más Alto" data-en="Discover Vibrate Higher">Descubre Vibrar Más Alto</a>
-                    <a href="biografia.html" class="btn-azul" data-es="Saber más sobre mí" data-en="About me">Saber más sobre mí</a>
+                    <a href="libro.html" class="btn-azul btn-libro" data-es="Descubre mi libro Vibrar Más Alto" data-en="Discover my book, Vibrate Higher">Descubre mi libro Vibrar Más Alto</a>
+                    <a href="charlas.html" class="btn-azul" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
                 </div>
             </div>
         </section>
+        <img class="home-signature" src="Imagenes/vibrar-mas-alto-dorado.png" width="160" height="160" alt="Vibrar Más Alto">
     </main>
 
     <footer class="home-footer">
@@ -132,7 +134,5 @@ dropdownLinks.forEach(link => {
     }
 });
 </script>
-</body>
-</html>
 </body>
 </html>
