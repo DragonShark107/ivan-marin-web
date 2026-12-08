@@ -11,11 +11,12 @@
     <link rel="stylesheet" href="libro.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
-        .book-edition { margin: 1.5rem auto 0; }
+        .book-edition { margin: clamp(1.75rem, 3vw, 2.5rem) auto 0; }
         .book-edition h2, .book-edition strong { color: var(--blanco); }
         .book-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-        .book-edition h2 { font-size: 1.15rem; line-height: 1.35; letter-spacing: .08em; scroll-margin-top: 11rem; }
+        .book-edition h2 { font-size: 1.375rem; line-height: 1.35; letter-spacing: .08em; scroll-margin-top: 11rem; }
         .book-edition p { margin-block: 1em; }
+        .book-edition .book-question { margin-block-end: clamp(1.65rem, 3vw, 2.35rem); }
         .book-edition > .book-body-text {
             text-align: justify;
             hyphens: auto;
@@ -23,7 +24,7 @@
         .book-question, .book-jump { text-align: center; }
         .book-question { font-size: clamp(1.2rem, 3vw, 1.45rem); line-height: 1.45; text-wrap: balance; }
         .book-edition .book-jump { margin-bottom: 2rem; }
-        .book-section { border-top: 1px solid #333; margin-top: 2.5rem; padding-top: 1.5rem; }
+        .book-section { border-top: 1px solid #333; margin-top: clamp(2.85rem, 5vw, 3.75rem); padding-top: 1.5rem; }
         .book-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
         .book-purchase { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .book-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55rem 1rem; border: 1px solid var(--azul-contacto); color: var(--blanco); font-size: .95rem; text-align: center; text-decoration: none; }
@@ -54,6 +55,7 @@
             .reader-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
         }
     </style>
+    <link rel="stylesheet" href="marca-interior.css">
 </head>
 
 <!-- Google tag (gtag.js) -->
@@ -69,7 +71,7 @@
 <body class="interna-body">
 
     <header class="header-interna">
-        <div class="brand"><a href="index.html">Iván Marín García</a></div>
+        <div class="brand"><a href="index.html"><img class="brand-mark" src="Imagenes/vibrar-mas-alto-dorado.png" width="28" height="28" alt="">Iván Marín García</a></div>
         <nav class="nav-principal">
             <a href="biografia.html" data-es="Biografía" data-en="Biography">Biografía</a>
             <div class="nav-item dropdown">
@@ -86,6 +88,7 @@
             <a href="proyectos.html" data-es="Proyectos" data-en="Projects">Proyectos</a>
             <a href="obras.html" data-es="Obras" data-en="Works">Obras</a>
             <a href="libro.html" class="active" data-es="Libro" data-en="Book">Libro</a>
+            <a href="charlas.html" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
             <a href="medios.html" data-es="Prensa y medios" data-en="Press &amp; Media">Prensa y medios</a>
             <a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a>
             <button id="lang-switch" class="lang-btn">EN</button>
@@ -100,7 +103,6 @@
         <article lang="es" class="book-edition texto-unificado">
             <h1 class="book-title">Vibrar Más Alto. La música invisible de tu vida</h1>
             <p class="book-question"><strong>¿Y si lo que puede transformar tu vida no es lo que haces,<br> sino desde dónde lo haces?</strong></p>
-            <p class="book-jump"><a class="book-button" href="#compra-es">DESCUBRE EL LIBRO</a></p>
             <p class="book-body-text">A veces nos esforzamos por mejorar, alcanzar nuevas metas o encontrar fuera lo que sentimos que nos falta. Pero ¿cuánto cambiaría nuestra vida si aprendiéramos a relacionarnos de otra manera con nosotros mismos?</p>
             <p class="book-body-text"><em>Vibrar Más Alto</em> es una invitación a descubrir el estado interior desde el que afrontamos nuestros miedos, nos relacionamos con los demás y damos lo mejor de nosotros mismos.</p>
             <p class="book-body-text">A través de experiencias personales y reflexiones nacidas de una vida dedicada a la música, Iván explora cómo la presencia, la conciencia y la coherencia pueden transformar nuestra manera de aprender, crear y vivir</p>
@@ -153,7 +155,7 @@
                 <p class="reader-amazon"><a href="https://www.amazon.es/dp/B0HRQYNLN3#customerReviews" hreflang="es">Ver reseñas en Amazon</a></p>
             </section>
             <section class="book-section" aria-labelledby="compra-es">
-                <h2 id="compra-es">DESCUBRE EL LIBRO</h2>
+                <h2 id="compra-es">Opciones de compra</h2>
                 <div class="book-actions book-purchase">
                     <a class="book-button book-primary" href="https://www.amazon.es/dp/B0HQ2B3TDK" target="_blank" rel="noopener">eBook en español</a>
                     <a class="book-button" href="https://www.amazon.es/dp/B0HQPRQY8W" target="_blank" rel="noopener">eBook en inglés</a>
@@ -163,7 +165,7 @@
                 <p><em>En Amazon puedes elegir entre tapa blanda y tapa dura para las ediciones impresas.</em></p>
             </section>
             <section class="book-section" aria-labelledby="firma-es">
-                <h2 id="firma-es">UN LIBRO. UNA DEDICATORIA PERSONAL.</h2>
+                <h2 id="firma-es">Ejemplares firmados y dedicados</h2>
                 <p>Si deseas recibir un ejemplar de <em>Vibrar Más Alto</em> firmado y dedicado, puedes escribirme directamente a través de la sección de contacto de esta web.</p>
                 <p><strong>Será un placer dedicártelo personalmente.</strong></p>
                 <p><em>Envíos de ejemplares dedicados exclusivamente dentro de España.</em></p>
@@ -178,7 +180,6 @@
         <article lang="en" class="book-edition texto-unificado" hidden>
             <h1 class="book-title">Vibrate Higher. The Invisible Music of Your Life</h1>
             <p class="book-question"><strong>What if the key to transforming your life isn't what you do,<br> but the place within you from which you do it?</strong></p>
-            <p class="book-jump"><a class="book-button" href="#compra-en">DISCOVER THE BOOK</a></p>
             <p class="book-body-text">We spend so much of our lives trying to improve, achieve more, or find outside ourselves what we feel is missing. But how much could change if we learned to relate to ourselves differently?</p>
             <p class="book-body-text"><em>Vibrate Higher</em> invites you to discover the inner state from which we face our fears, connect with others, and bring out the best in ourselves.</p>
             <p class="book-body-text">Drawing on personal experiences and reflections from a life devoted to music, Iván explores how presence, awareness, and inner coherence can transform the way we learn, create, and live.</p>
@@ -232,7 +233,7 @@
                 <p class="reader-amazon"><a href="https://www.amazon.es/dp/B0HRQYNLN3#customerReviews" hreflang="es">See reviews on Amazon (in Spanish)</a></p>
             </section>
             <section class="book-section" aria-labelledby="compra-en">
-                <h2 id="compra-en">DISCOVER THE BOOK</h2>
+                <h2 id="compra-en">Purchase options</h2>
                 <div class="book-actions book-purchase">
                     <a class="book-button book-primary" href="https://www.amazon.es/dp/B0HQPRQY8W" target="_blank" rel="noopener">English eBook</a>
                     <a class="book-button" href="https://www.amazon.es/dp/B0HQ2B3TDK" target="_blank" rel="noopener">Spanish eBook</a>
@@ -242,7 +243,7 @@
                 <p><em>On Amazon, you can choose between paperback and hardcover for the print editions.</em></p>
             </section>
             <section class="book-section" aria-labelledby="firma-en">
-                <h2 id="firma-en">A BOOK. A PERSONAL DEDICATION.</h2>
+                <h2 id="firma-en">Signed and personally dedicated copies</h2>
                 <p>If you would like a signed and dedicated copy of <em>Vibrate Higher</em>, you can contact me directly through this website.</p>
                 <p><strong>It would be a pleasure to write a personal dedication for you.</strong></p>
                 <p><em>Personally dedicated copies ship within Spain only.</em></p>

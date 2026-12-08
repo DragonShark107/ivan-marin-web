@@ -1,0 +1,8 @@
+.brand .brand-mark {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    margin-inline-end: .5rem;
+    vertical-align: middle;
+}
