@@ -35,6 +35,9 @@
         .press-photo { margin: 1.25rem 0 1.5rem; }
         .press-photo img { display: block; width: 100%; height: auto; }
         .press-photo figcaption { margin-top: .4rem; font-size: .85rem; }
+        .press-video { margin: 1.25rem 0 1.5rem; }
+        .press-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid #333; }
+        .press-video figcaption { margin-top: .5rem; font-size: .85rem; }
     </style>
     <link rel="stylesheet" href="marca-interior.css">
 </head>
@@ -78,6 +81,27 @@
 
     <main class="container-proyectos">
         <h1 data-es="Prensa y medios" data-en="Press &amp; Media">Prensa y medios</h1>
+        <article id="radio-voz" class="book-section press-entry texto-unificado" aria-labelledby="radio-voz-titulo">
+            <h2 id="radio-voz-titulo">Radio Voz · Voces de A Coruña</h2>
+            <div class="press-language" lang="es">
+                <p class="press-meta">Radio · <time datetime="2026-12-14">14 de diciembre de 2026</time></p>
+                <p>¿Se puede explicar la música o hay que sentirla? En esta conversación, Iván Marín García comparte el mensaje de <em>Vibrar Más Alto</em>: encontrar nuestra propia voz y cambiar el lugar desde el que vivimos las cosas.</p>
+            </div>
+            <div class="press-language" lang="en" hidden>
+                <p class="press-meta">Radio · <time datetime="2026-12-14">14 December 2026</time></p>
+                <p>Can music be explained, or must it be felt? In this conversation, Iván Marín García shares the message of <em>Vibrate Higher</em>: discovering our own voice and reconsidering the place within us from which we experience life.</p>
+            </div>
+            <figure class="press-video">
+                <video controls playsinline preload="none" width="1280" height="720" poster="Imagenes/radio-voz-vibrar-mas-alto.jpg" aria-label="Extracto de la entrevista en Radio Voz" id="radio-voz-video">
+                    <source src="Imagenes/radio-voz-vibrar-mas-alto.mp4" type="video/mp4">
+                    <a href="Imagenes/radio-voz-vibrar-mas-alto.mp4" data-es="Ver el vídeo" data-en="Watch the video">Ver el vídeo</a>
+                </video>
+                <figcaption data-es="Selección de la entrevista · 45 s · Audio y subtítulos en español." data-en="Interview highlights · 45 sec · Spanish audio and subtitles.">Selección de la entrevista · 45 s · Audio y subtítulos en español.</figcaption>
+            </figure>
+            <div class="book-actions">
+                <a class="book-button" href="libro.html" data-es="Descubrir Vibrar Más Alto" data-en="Explore Vibrate Higher">Descubrir Vibrar Más Alto</a>
+            </div>
+        </article>
         <article id="la-opinion" class="book-section press-entry texto-unificado" aria-labelledby="la-opinion-titulo">
             <h2 id="la-opinion-titulo" lang="es">La Opinión de A Coruña</h2>
             <div class="press-language" lang="es">
@@ -155,6 +179,7 @@
             element.textContent = element.dataset[lang];
         });
 
+        document.getElementById('radio-voz-video').setAttribute('aria-label', isSpanish ? 'Extracto de la entrevista en Radio Voz' : 'Radio Voz interview highlights (Spanish)');
         document.documentElement.lang = lang;
         document.title = isSpanish
             ? 'Prensa y medios | Iván Marín García'
@@ -212,3 +237,4 @@
 </script>
 </body>
 </html>
+
