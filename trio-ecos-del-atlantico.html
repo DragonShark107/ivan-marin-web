@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trío Ecos del Atlántico | Iván Marín García</title>
+    <meta name="description" content="Trío Ecos del Atlántico: clarinete, viola y piano. Iván Marín García, Raymond Arteaga Morales y Alicia González Permuy.">
+    <link rel="icon" type="image/x-icon" href="Imagenes/Logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="proyectos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="marca-interior.css">
+    <style>
+        .trio-detail .proyectos-header { margin-bottom: 2rem; }
+        .trio-detail .proyectos-header h1 { font-size: clamp(1.9rem, 5vw, 3rem); letter-spacing: 4px; }
+        .trio-instruments { color: var(--gris-texto); font-size: 1rem; }
+        .trio-hero { max-width: 1000px; margin: 0 auto 3rem; }
+        .trio-hero img { display: block; width: 100%; height: auto; }
+        .trio-section { max-width: 1000px; margin: 0 auto 3rem; border-top: 1px solid #333; padding-top: 2rem; }
+        .trio-section h2 { font: 400 clamp(1.5rem, 4vw, 2rem) 'Playfair Display', serif; margin-bottom: 1rem; color: var(--blanco); }
+        .trio-section p { color: #b0b0b0; font-size: 1.05rem; line-height: 1.8; }
+        .trio-members { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem; }
+        .trio-members h3 { font: 400 1.3rem 'Playfair Display', serif; color: var(--blanco); }
+        .trio-members .trio-role { color: #79b4ce; margin-bottom: .7rem; }
+        .trio-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+        .trio-actions .btn-proyecto, .trio-back .btn-proyecto { text-align: center; padding: 14px 22px; }
+        .trio-back { text-align: center; padding-top: 1rem; }
+        @media (max-width: 900px) { .trio-members { grid-template-columns: 1fr; gap: 1.5rem; } .trio-detail .trio-hero { margin-bottom: 2rem; } }
+        @media (max-width: 480px) { .trio-actions .btn-proyecto { flex: 1 1 100%; } }
+    </style>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GDHJ97QS3Q');
+</script>
+
+<body class="interna-body">
+
+    <header class="header-interna">
+        <div class="brand"><a href="index.html"><img class="brand-mark" src="Imagenes/vibrar-mas-alto-dorado.png" width="28" height="28" alt="">Iván Marín García</a></div>
+        <nav class="nav-principal">
+            <a href="biografia.html" data-es="Biografía" data-en="Biography">Biografía</a>
+            <div class="nav-item dropdown">
+                <a href="actividades.html" class="dropbtn" data-es="Actividades" data-en="Activities">Actividades</a>
+                <span class="dropdown-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                <div class="dropdown-menu">
+                    <a href="actividades.html#acompanamiento" data-es="Acompañamiento Artístico" data-en="Artistic Accompaniment">Acompañamiento Artístico</a>
+                    <a href="actividades.html#docencia" data-es="Docencia" data-en="Teaching">Docencia</a>
+                    <a href="actividades.html#audio" data-es="Edición & Masterización" data-en="Editing & Mastering">Edición & Masterización</a>
+                    <a href="actividades.html#charlas" data-es="Conferencias & Diálogos" data-en="Conferences & Dialogues">Conferencias & Diálogos</a>
+                    <a href="actividades.html#boquillas" data-es="Retoque de Boquillas" data-en="Mouthpiece Refacing">Retoque de Boquillas</a>
+                </div>
+            </div>
+            <a href="proyectos.html" class="active" data-es="Proyectos" data-en="Projects">Proyectos</a>
+            <a href="obras.html" data-es="Obras" data-en="Works">Obras</a>
+            <a href="libro.html" data-es="Libro" data-en="Book">Libro</a>
+            <a href="charlas.html" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
+            <a href="medios.html" data-es="Prensa y medios" data-en="Press &amp; Media">Prensa y medios</a>
+            <a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a>
+            <button id="lang-switch" class="lang-btn">EN</button>
+        </nav>
+    </header>
+
+    <main class="proyectos-container trio-detail">
+        <header class="proyectos-header">
+            <h1>Trío Ecos del Atlántico</h1>
+            <div class="linea-decorativa"></div>
+            <p class="trio-instruments" data-es="Clarinete · Viola · Piano" data-en="Clarinet · Viola · Piano">Clarinete · Viola · Piano</p>
+        </header>
+        <div class="trio-hero"><img src="Imagenes/trio-ecos-del-atlantico.jpg" width="1200" height="849" alt="Raymond Arteaga, Alicia González Permuy e Iván Marín"></div>
+        <section class="trio-section">
+            <h2 data-es="Una voz camerística propia" data-en="A distinctive chamber music voice">Una voz camerística propia</h2>
+            <p data-es="El Trío Ecos del Atlántico nace de la unión de tres músicos con trayectorias internacionales que convergen en Galicia. El clarinete, la viola y el piano se entrelazan para crear un sonido íntimo y envolvente, donde la música se convierte en un espacio de conexión humana." data-en="Trío Ecos del Atlántico brings together three musicians with international careers who have converged in Galicia. Clarinet, viola and piano intertwine to create an intimate, immersive sound, making music a space for human connection.">El Trío Ecos del Atlántico nace de la unión de tres músicos con trayectorias internacionales que convergen en Galicia. El clarinete, la viola y el piano se entrelazan para crear un sonido íntimo y envolvente, donde la música se convierte en un espacio de conexión humana.</p>
+        </section>
+        <section class="trio-section">
+            <h2 data-es="Intérpretes" data-en="Musicians">Intérpretes</h2>
+            <div class="trio-members">
+                <article><h3>Iván Marín García</h3><p class="trio-role" data-es="Clarinete" data-en="Clarinet">Clarinete</p><p data-es="Clarinete principal asistente de la Orquesta Sinfónica de Galicia desde 2007. Formado en Los Ángeles y ganador del Buffet North America Clarinet Competition." data-en="Assistant principal clarinet of the Galicia Symphony Orchestra since 2007. Trained in Los Angeles and winner of the Buffet North America Clarinet Competition.">Clarinete principal asistente de la Orquesta Sinfónica de Galicia desde 2007. Formado en Los Ángeles y ganador del Buffet North America Clarinet Competition.</p></article>
+                <article><h3>Raymond Arteaga Morales</h3><p class="trio-role" data-es="Viola" data-en="Viola">Viola</p><p data-es="Viola de la Orquesta Sinfónica de Galicia desde 2002. Anteriormente viola principal en la Filarmónica del Caribe y la Sinfónica Nacional de Cuba." data-en="A member of the Galicia Symphony Orchestra since 2002. Previously principal viola of the Caribbean Philharmonic and the National Symphony Orchestra of Cuba.">Viola de la Orquesta Sinfónica de Galicia desde 2002. Anteriormente viola principal en la Filarmónica del Caribe y la Sinfónica Nacional de Cuba.</p></article>
+                <article><h3>Alicia González Permuy</h3><p class="trio-role" data-es="Piano" data-en="Piano">Piano</p><p data-es="Formada en Barcelona y Tilburg, galardonada en concursos internacionales y colaboradora habitual de la Orquesta Sinfónica de Galicia." data-en="Trained in Barcelona and Tilburg, an international competition prizewinner and a regular collaborator with the Galicia Symphony Orchestra.">Formada en Barcelona y Tilburg, galardonada en concursos internacionales y colaboradora habitual de la Orquesta Sinfónica de Galicia.</p></article>
+            </div>
+        </section>
+        <section class="trio-section">
+            <h2 data-es="Propuesta artística" data-en="Artistic programme">Propuesta artística</h2>
+            <p data-es="Un recorrido desde la elegancia de Mozart, pasando por Bruch y Schumann, hasta la energía de Piazzolla y la calidez latinoamericana de Paquito D’Rivera. El trío presentó este programa el 16 de diciembre de 2026 en el Ciclo de Música de Cámara de Afundación, en A Coruña." data-en="A journey from Mozart’s classical elegance through Bruch and Schumann to Piazzolla’s energy and the Latin American warmth of Paquito D’Rivera. The trio presented this programme on 16 December 2026 at Afundación’s Chamber Music Series in A Coruña.">Un recorrido desde la elegancia de Mozart, pasando por Bruch y Schumann, hasta la energía de Piazzolla y la calidez latinoamericana de Paquito D’Rivera. El trío presentó este programa el 16 de diciembre de 2026 en el Ciclo de Música de Cámara de Afundación, en A Coruña.</p>
+            <div class="trio-actions">
+                <a class="btn-proyecto" href="Imagenes/trio-ecos-del-atlantico-dossier.pdf" data-es="DOSSIER ARTÍSTICO (PDF)" data-en="ARTISTIC DOSSIER (PDF, SPANISH)">DOSSIER ARTÍSTICO (PDF)</a>
+                <a class="btn-proyecto" href="contacto.html" data-es="CONTACTO" data-en="CONTACT">CONTACTO</a>
+            </div>
+        </section>
+        <div class="trio-back"><a class="btn-proyecto" href="proyectos.html" data-es="VOLVER A PROYECTOS" data-en="BACK TO PROJECTS">VOLVER A PROYECTOS</a></div>
+    </main>
+
+    <footer class="home-footer">
+        <p>&copy; 2026 - Iván Marín García</p>
+        <p class="creador">
+        <span data-es="Creado por " data-en="Created by ">Creado por </span>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=izanvalverde6@gmail.com" target="_blank" class="link-creador">IZANVALVERDE6@GMAIL.COM</a>
+    </p>
+    </footer>
+
+    <script>
+        const langSwitch = document.getElementById('lang-switch');
+        let currentLang = localStorage.getItem('prefLang') === 'en' ? 'en' : 'es';
+
+       const updateLanguage = (lang) => {
+            // Cambiar textos
+            document.querySelectorAll('[data-es]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${lang}`);
+            });
+            
+            // Cambiar imágenes
+            document.querySelectorAll('img[data-src-es]').forEach(img => {
+                img.src = img.getAttribute(`data-src-${lang}`);
+            });
+
+            document.documentElement.lang = lang;
+            document.title = "Trío Ecos del Atlántico | Iván Marín García";
+            langSwitch.innerText = lang === 'es' ? 'EN' : 'ES';
+            localStorage.setItem('prefLang', lang);
+        };
+
+        langSwitch.addEventListener('click', () => {
+            currentLang = (currentLang === 'es') ? 'en' : 'es';
+            updateLanguage(currentLang);
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const dropdown = document.querySelector('.nav-item.dropdown');
+            const dropbtn = document.querySelector('.dropbtn');
+            const arrow = document.querySelector('.dropdown-arrow');
+            const menu = document.querySelector('.dropdown-menu');
+
+            if (dropdown && dropbtn && menu) {
+                const toggleMobileMenu = (e) => {
+                    if (window.innerWidth <= 900) {
+                        if (!menu.classList.contains('active')) {
+                            e.preventDefault(); 
+                            e.stopPropagation();
+                            menu.classList.add('active');
+                            if (arrow) arrow.classList.add('active');
+                        } 
+                    }
+                };
+
+                dropbtn.addEventListener('click', toggleMobileMenu);
+
+                if (arrow) {
+                    arrow.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        menu.classList.toggle('active');
+                        arrow.classList.toggle('active');
+                    });
+                }
+
+                document.addEventListener('click', (e) => {
+                    if (!dropdown.contains(e.target)) {
+                        menu.classList.remove('active');
+                        if (arrow) arrow.classList.remove('active');
+                    }
+                });
+            }
+            updateLanguage(currentLang);
+        });
+    </script>
+</body>
+</html>
