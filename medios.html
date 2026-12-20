@@ -36,7 +36,8 @@
         .press-photo img { display: block; width: 100%; height: auto; }
         .press-photo figcaption { margin-top: .4rem; font-size: .85rem; }
         .press-video { margin: 1.25rem 0 1.5rem; }
-        .press-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid #333; }
+        .press-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border: 1px solid #333; object-fit: contain; }
+        .press-video video.portrait-video { aspect-ratio: 9 / 16; max-width: 480px; margin-inline: auto; }
         .press-video figcaption { margin-top: .5rem; font-size: .85rem; }
     </style>
     <link rel="stylesheet" href="marca-interior.css">
@@ -96,6 +97,19 @@
                     <source src="Imagenes/radio-voz-vibrar-mas-alto.mp4" type="video/mp4">
                     <a href="Imagenes/radio-voz-vibrar-mas-alto.mp4" data-es="Ver el vídeo" data-en="Watch the video">Ver el vídeo</a>
                 </video>
+                <script>
+                    // Select the native portrait edit for narrow portrait screens.
+                    // Keep the selected source during playback, even when the device rotates.
+                    (() => {
+                        if (!window.matchMedia('(max-width: 700px) and (orientation: portrait)').matches) return;
+                        const video = document.getElementById('radio-voz-video');
+                        video.classList.add('portrait-video');
+                        video.width = 720;
+                        video.height = 1280;
+                        video.poster = 'Imagenes/radio-voz-vibrar-mas-alto-movil.jpg';
+                        video.src = 'Imagenes/radio-voz-vibrar-mas-alto-movil.mp4';
+                    })();
+                </script>
                 <figcaption data-es="Selección de la entrevista · 45 s · Audio y subtítulos en español." data-en="Interview highlights · 45 sec · Spanish audio and subtitles.">Selección de la entrevista · 45 s · Audio y subtítulos en español.</figcaption>
             </figure>
             <div class="book-actions">
