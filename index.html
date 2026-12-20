@@ -22,6 +22,43 @@
     <meta name="twitter:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="index.css">
+    <style>
+        .home-sample-link {
+            display: inline-block;
+            margin-top: 1.15rem;
+            padding: 9px 22px;
+            max-width: 100%;
+            border: 1px solid #f4dda1;
+            border-radius: 5px;
+            background: linear-gradient(110deg, #ba8c38 0%, #f5dfa4 48%, #d2a74e 100%);
+            color: #201609;
+            font-size: .8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: normal;
+            text-transform: uppercase;
+            text-decoration: none;
+            box-shadow: 0 0 12px rgba(229, 188, 100, .25);
+            animation: sample-glow 3.8s ease-in-out infinite;
+            transition: background .3s ease, box-shadow .3s ease;
+        }
+        @keyframes sample-glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(229, 188, 100, .25), 0 0 0 1px rgba(255,255,255,.09); }
+            50% { box-shadow: 0 0 22px rgba(255,255,255,.48), 0 0 38px rgba(232,194,111,.22), 0 0 0 1px rgba(255,255,255,.7); }
+        }
+        .home-sample-link:hover, .home-sample-link:focus-visible {
+            animation: none;
+            background: linear-gradient(110deg, #dfb661, #fff4d2 48%, #e5bf74);
+            box-shadow: 0 0 22px rgba(255,255,255,.5);
+        }
+        .home-sample-link:focus-visible { outline: 2px solid var(--blanco); outline-offset: 5px; }
+        @media (prefers-reduced-motion: reduce) {
+            .home-sample-link { animation: none; transition: none; }
+        }
+        @media (max-width: 480px) {
+            .home-sample-link { padding: 9px 18px; font-size: .8rem; }
+        }
+    </style>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 
     <!-- Google tag (gtag.js) -->
@@ -79,6 +116,7 @@
                     <a href="libro.html" class="btn-azul btn-libro" data-es="Descubre mi libro Vibrar Más Alto" data-en="Discover my book, Vibrate Higher">Descubre mi libro Vibrar Más Alto</a>
                     <a href="charlas.html" class="btn-azul" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
                 </div>
+                <a class="home-sample-link" href="libro.html#muestra" data-es="Leer una muestra gratuita" data-en="Read a free sample">Leer una muestra gratuita</a>
             </div>
         </section>
         <img class="home-signature" src="Imagenes/vibrar-mas-alto-dorado.png" width="160" height="160" alt="Vibrar Más Alto">
