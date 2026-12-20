@@ -5,22 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contacta con Iván Marín García para proyectos de ingeniería de sonido, masterización o servicios musicales de clarinete.">
     <title>Contacto | Iván Marín García</title>
-    <link rel="icon" type="image/x-icon" href="Imagenes/Logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Imagenes/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="Imagenes/favicon-192.png">
+    <link rel="apple-touch-icon" href="Imagenes/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Iván Marín García">
+    <meta property="og:title" content="Contacto | Iván Marín García">
+    <meta property="og:description" content="Contacta con Iván Marín García para proyectos de ingeniería de sonido, masterización o servicios musicales de clarinete.">
+    <meta property="og:url" content="https://ivanmaringarcia.com/contacto.html">
+    <meta property="og:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logotipo de Iván Marín García">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="contacto.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="marca-interior.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-GDHJ97QS3Q');
+    </script>
 </head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-GDHJ97QS3Q');
-</script>
+
 
 <body class="interna-body">
 
@@ -53,7 +69,7 @@
         <section class="contacto-wrapper">
             <div class="contacto-info">
                 <h1 class="titulo-servicio" data-es='<span class="txt-azul">Hablemos</span>' data-en='<span class="txt-azul">Let&#39;s talk</span>'><span class="txt-azul">Hablemos</span></h1>
-                <p style= text-align:justify; data-es="Si quieres invitarme a una charla, una entrevista o un encuentro de lectura, o tienes en mente una colaboración artística o educativa, cuéntame tu idea." data-en="If you’d like to invite me to a talk, an interview or a book event, or you have an artistic or educational collaboration in mind, I’d love to hear your idea.">
+                <p class="texto-justificado" style="text-align: justify;" data-es="Si quieres invitarme a una charla, una entrevista o un encuentro de lectura, o tienes en mente una colaboración artística o educativa, cuéntame tu idea." data-en="If you’d like to invite me to a talk, an interview or a book event, or you have an artistic or educational collaboration in mind, I’d love to hear your idea.">
                     Si quieres invitarme a una charla, una entrevista o un encuentro de lectura, o tienes en mente una colaboración artística o educativa, cuéntame tu idea.
                 </p>
                 <br>
@@ -117,10 +133,10 @@
 
         <section class="feedback-container">
             <div class="feedback-inner">
-                <h3 data-es="Comparte tu eco musical <br>Tu comentario importa" data-en="Share your musical echo <br>Your comment matters">“Comparte tu eco musical” como encabezado, y justo debajo “Tu comentario nos importa”</h3>
+                <h3 data-es="Comparte tu eco musical <br>Tu comentario importa" data-en="Share your musical echo <br>Your comment matters">Comparte tu eco musical <br>Tu comentario importa</h3>
                 <div class="input-box">
-                    <input type="text" id="nombre-usuario" placeholder="TU NOMBRE" data-es-placeholder="TU NOMBRE" data-en-placeholder="YOUR NAME">
-                    <textarea id="nuevo-comentario" placeholder="COMENTARIO..." rows="2" data-es-placeholder="COMENTARIO..." data-en-placeholder="COMMENT..."></textarea>
+                    <input type="text" id="nombre-usuario" maxlength="60" placeholder="TU NOMBRE" data-es-placeholder="TU NOMBRE" data-en-placeholder="YOUR NAME">
+                    <textarea id="nuevo-comentario" maxlength="1000" placeholder="COMENTARIO..." rows="2" data-es-placeholder="COMENTARIO..." data-en-placeholder="COMMENT..."></textarea>
                     <button id="btn-comentar" data-es="ENVIAR" data-en="SUBMIT">ENVIAR</button>
                 </div>
                 <div id="lista-comentarios"></div>
@@ -139,21 +155,34 @@
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-app.js";
         import { getDatabase, ref, push, onValue, remove } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-database.js";
-        
-        const firebaseConfig = { 
-            databaseURL: "https://ivanmarinweb-d02b4-default-rtdb.firebaseio.com", 
-            projectId: "ivanmarinweb-d02b4" 
+
+        const firebaseConfig = {
+            databaseURL: "https://ivanmarinweb-d02b4-default-rtdb.firebaseio.com",
+            projectId: "ivanmarinweb-d02b4"
         };
         const app = initializeApp(firebaseConfig);
         const database = getDatabase(app);
         const commentsRef = ref(database, "comentarios");
 
-        const CLAVE_MAESTRA = "Ivan2026"; 
-        let misComentarios = JSON.parse(localStorage.getItem('mis_comentarios')) || [];
+        // La clave de administrador ya no está escrita en el código: solo se guarda su huella SHA-256.
+        // Para cambiarla, calcula el SHA-256 de la nueva clave y sustituye este valor.
+        const HASH_CLAVE_MAESTRA = "a2f9ab357c24b2b7f6977788bda426b5da4bd4830cc6db028e7b352f0af9fce4";
+        const MAX_NOMBRE = 60;
+        const MAX_TEXTO = 1000;
 
-        // Función para borrar comentarios expuesta a nivel global
-        window.borrarComentario = (id) => {
-            if(confirm("¿Borrar comentario?")) {
+        let misComentarios = [];
+        try { misComentarios = JSON.parse(localStorage.getItem('mis_comentarios')) || []; } catch { misComentarios = []; }
+        let ultimoSnapshot = null;
+        let esAdmin = false;
+
+        const sha256 = async (texto) => {
+            if (!window.crypto || !crypto.subtle) return "";
+            const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texto));
+            return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+        };
+
+        const borrarComentario = (id) => {
+            if (confirm("¿Borrar comentario?")) {
                 remove(ref(database, `comentarios/${id}`)).then(() => {
                     misComentarios = misComentarios.filter(item => item !== id);
                     localStorage.setItem('mis_comentarios', JSON.stringify(misComentarios));
@@ -161,60 +190,75 @@
             }
         };
 
+        // Se construye cada comentario con textContent: el texto que escribe la gente
+        // nunca se interpreta como HTML ni como código.
         const renderComentarios = (snapshot) => {
             const lista = document.getElementById('lista-comentarios');
-            const nombreActual = document.getElementById('nombre-usuario').value.trim();
-            lista.innerHTML = "";
+            lista.replaceChildren();
+            if (!snapshot || !snapshot.exists()) return;
 
-            if (snapshot.exists()) {
-                Object.entries(snapshot.val()).reverse().forEach(([key, comment]) => {
-                    const post = document.createElement('div');
-                    post.className = 'comment-entry';
-                    
-                    const esAdmin = (nombreActual === CLAVE_MAESTRA);
-                    const esAutor = misComentarios.includes(key);
+            Object.entries(snapshot.val()).reverse().forEach(([key, comment]) => {
+                if (!comment || typeof comment !== "object") return;
 
-                    const deleteBtn = (esAdmin || esAutor) 
-                    ? `<i class="fa-solid fa-trash btn-eliminar-comentario" onclick="borrarComentario('${key}')"></i>` 
-                    : "";
+                const post = document.createElement('div');
+                post.className = 'comment-entry';
 
-                    post.innerHTML = `
-                        <div class="entry-header">
-                            <span class="entry-user">${comment.user}</span>
-                            <div>
-                                <span style="font-size: 0.8rem; color: #888;">${comment.date}</span>
-                                ${deleteBtn}
-                            </div>
-                        </div>
-                        <div class="entry-body" style="margin-top: 5px; color: #ddd;">${comment.body}</div>`;
-                    lista.appendChild(post);
-                });
-            }
+                const header = document.createElement('div');
+                header.className = 'entry-header';
+
+                const user = document.createElement('span');
+                user.className = 'entry-user';
+                user.textContent = String(comment.user ?? "").slice(0, MAX_NOMBRE);
+
+                const meta = document.createElement('div');
+                const date = document.createElement('span');
+                date.style.cssText = 'font-size: 0.8rem; color: #888;';
+                date.textContent = String(comment.date ?? "").slice(0, 30);
+                meta.appendChild(date);
+
+                if (esAdmin || misComentarios.includes(key)) {
+                    const del = document.createElement('i');
+                    del.className = 'fa-solid fa-trash btn-eliminar-comentario';
+                    del.setAttribute('role', 'button');
+                    del.setAttribute('aria-label', 'Borrar comentario');
+                    del.addEventListener('click', () => borrarComentario(key));
+                    meta.appendChild(del);
+                }
+
+                header.append(user, meta);
+
+                const body = document.createElement('div');
+                body.className = 'entry-body';
+                body.style.cssText = 'margin-top: 5px; color: #ddd; white-space: pre-wrap;';
+                body.textContent = String(comment.body ?? "").slice(0, MAX_TEXTO);
+
+                post.append(header, body);
+                lista.appendChild(post);
+            });
         };
 
-        // Escucha cambios en el campo de nombre para habilitar iconos de borrar al escribir la clave
-        document.getElementById('nombre-usuario').addEventListener('input', () => {
-            onValue(commentsRef, (snapshot) => {
-                renderComentarios(snapshot);
-            }, { onlyOnce: true });
+        // Si se escribe la clave de administrador en el campo de nombre, aparecen las papeleras
+        document.getElementById('nombre-usuario').addEventListener('input', async (e) => {
+            esAdmin = (await sha256(e.target.value.trim())) === HASH_CLAVE_MAESTRA;
+            renderComentarios(ultimoSnapshot);
         });
 
-        document.getElementById('btn-comentar').addEventListener('click', () => {
+        document.getElementById('btn-comentar').addEventListener('click', async () => {
             const nombreInput = document.getElementById('nombre-usuario');
             const textoInput = document.getElementById('nuevo-comentario');
-            const nombre = nombreInput.value.trim();
-            const texto = textoInput.value.trim();
+            const nombre = nombreInput.value.trim().slice(0, MAX_NOMBRE);
+            const texto = textoInput.value.trim().slice(0, MAX_TEXTO);
 
             if (!nombre || !texto) return;
-            if (nombre === CLAVE_MAESTRA) {
+            if ((await sha256(nombre)) === HASH_CLAVE_MAESTRA) {
                 alert("Nombre no permitido para comentarios públicos.");
                 return;
             }
 
-            const nuevoPostRef = push(commentsRef, { 
-                user: nombre, 
-                body: texto, 
-                date: new Date().toLocaleDateString() 
+            const nuevoPostRef = push(commentsRef, {
+                user: nombre,
+                body: texto,
+                date: new Date().toLocaleDateString()
             });
 
             misComentarios.push(nuevoPostRef.key);
@@ -223,6 +267,7 @@
         });
 
         onValue(commentsRef, (snapshot) => {
+            ultimoSnapshot = snapshot;
             renderComentarios(snapshot);
         });
     </script>
@@ -239,6 +284,7 @@
             document.querySelectorAll('[data-es-placeholder]').forEach(el => {
                 el.placeholder = el.getAttribute(`data-${lang}-placeholder`);
             });
+            document.title = lang === 'es' ? "Contacto | Iván Marín García" : "Contact | Iván Marín García";
             langSwitch.innerText = lang === 'es' ? 'EN' : 'ES';
             localStorage.setItem('prefLang', lang);
         };
@@ -256,24 +302,7 @@
             botonEnvio.innerHTML = currentLang === 'es' ? 'PROCESANDO...' : 'PROCESSING...';
         });
 
-        document.addEventListener('DOMContentLoaded', () => {
-            const dropbtn = document.querySelector('.dropbtn');
-            const menu = document.querySelector('.dropdown-menu');
-            const arrow = document.querySelector('.dropdown-arrow');
-
-            if (dropbtn && menu) {
-                dropbtn.addEventListener('click', (e) => {
-                    if (window.innerWidth <= 900) {
-                        if (!menu.classList.contains('active')) {
-                            e.preventDefault();
-                            e.stopPropagation();
-                            menu.classList.add('active');
-                            if (arrow) arrow.classList.add('active');
-                        }
-                    }
-                });
-            }
-        });
     </script>
+    <script src="menu.js"></script>
 </body>
 </html>

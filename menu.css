@@ -1,0 +1,34 @@
+/* Submenú "Actividades" para las páginas que usan actividades.css.
+   Mismo aspecto que en el resto de la web (fondo negro, borde fino). */
+.nav-item.dropdown { position: relative; display: flex; align-items: center; }
+.dropdown-arrow { font-size: 0.6rem; color: var(--azul-maestro); margin-left: 4px; cursor: pointer; transition: 0.3s; }
+.dropdown-arrow.active { transform: rotate(180deg); }
+
+.nav-principal .dropdown-menu {
+    position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(10px);
+    background: var(--negro); border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0; box-shadow: none;
+    min-width: 240px; padding: 10px 0; opacity: 0; visibility: hidden; transition: 0.3s; z-index: 1000;
+}
+.nav-principal .dropdown-menu a { display: block; padding: 12px 20px; color: var(--blanco); font-size: 0.7rem !important; }
+.nav-principal .dropdown-menu a:hover { background: rgba(47, 111, 163, 0.15); color: var(--azul-maestro) !important; }
+
+@media (min-width: 901px) {
+    .nav-item.dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(5px); }
+    .nav-item.dropdown:hover .dropdown-arrow { transform: rotate(180deg); }
+}
+
+@media (max-width: 900px) {
+    /* En el móvil el toque deja el menú en estado :hover; se fija la posición
+       para que el submenú quede centrado y dentro de la pantalla. */
+    .nav-principal .nav-item.dropdown .dropdown-menu,
+    .nav-principal .nav-item.dropdown:hover .dropdown-menu {
+        transform: translateX(-50%);
+        max-width: calc(100vw - 20px);
+    }
+    .nav-principal .dropdown-menu:not(.active) { opacity: 0; visibility: hidden; }
+    .nav-principal .dropdown-menu.active { opacity: 1; visibility: visible; top: 35px; }
+}
+
+/* Título principal solo para buscadores y lectores de pantalla */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

@@ -5,7 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prensa y medios | Iván Marín García</title>
     <meta name="description" content="Entrevistas y apariciones en medios de Iván Marín García.">
-    <link rel="icon" type="image/x-icon" href="Imagenes/Logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Imagenes/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="Imagenes/favicon-192.png">
+    <link rel="apple-touch-icon" href="Imagenes/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Iván Marín García">
+    <meta property="og:title" content="Prensa y medios | Iván Marín García">
+    <meta property="og:description" content="Entrevistas y apariciones en medios de Iván Marín García.">
+    <meta property="og:url" content="https://ivanmaringarcia.com/medios.html">
+    <meta property="og:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logotipo de Iván Marín García">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="libro.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
@@ -16,8 +29,13 @@
         .book-section { border-top: 1px solid #333; margin-top: 2.5rem; padding-top: 1.5rem; }
         .book-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
         .book-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55rem 1rem; border: 1px solid var(--azul-contacto); color: var(--blanco); font-size: .95rem; text-align: center; text-decoration: none; }
-        .book-button:hover, .book-primary { background: var(--azul-contacto); }
-        .book-primary:hover { background: #1A4C8B; }
+        .book-button { transition: background .3s ease, color .3s ease, box-shadow .3s ease; }
+        .book-primary { background: var(--azul-contacto); }
+        /* Mismo hover que el resto de la web: relleno azul, texto blanco y brillo azul */
+        @media (hover: hover) {
+            .book-button:hover { background: var(--azul-contacto); color: var(--blanco); box-shadow: 0 0 20px var(--azul-contacto); }
+        }
+        .book-button:active { background: var(--azul-contacto); color: var(--blanco); }
         .book-button:focus-visible, .lang-btn:focus-visible { outline: 2px solid var(--blanco); outline-offset: 4px; }
         @media (max-width: 540px) {
             .book-actions .book-button { flex: 1 1 100%; }
@@ -37,17 +55,20 @@
         .press-photo figcaption { margin-top: .4rem; font-size: .85rem; }
     </style>
     <link rel="stylesheet" href="marca-interior.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-GDHJ97QS3Q');
+    </script>
 </head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-GDHJ97QS3Q');
-</script>
+
 
 <body class="interna-body">
 

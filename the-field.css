@@ -137,7 +137,7 @@ body.interna-body {
 }
 
 /* Contenedor principal con relación de aspecto 16:9 */
-#video-perfil { 
+.video-perfil { 
     position: relative; 
     padding-bottom: 56.25%; 
     height: 0; 
@@ -148,7 +148,7 @@ body.interna-body {
 }
 
 /* Ajuste del video para que llene el contenedor */
-#video-perfil video { 
+.video-perfil video { 
     position: absolute; 
     top: 0; 
     left: 0; 

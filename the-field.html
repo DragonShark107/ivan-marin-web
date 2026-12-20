@@ -3,23 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="THE FIELD: proyecto de Iván Marín García con José Manuel Cancela, Miguel Thomas y Kary Regragui.">
     <title>THE FIELD | Iván Marín García</title>
-    <link rel="icon" type="image/x-icon" href="Imagenes/Logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Imagenes/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="Imagenes/favicon-192.png">
+    <link rel="apple-touch-icon" href="Imagenes/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Iván Marín García">
+    <meta property="og:title" content="THE FIELD | Iván Marín García">
+    <meta property="og:description" content="THE FIELD: proyecto de Iván Marín García con José Manuel Cancela, Miguel Thomas y Kary Regragui.">
+    <meta property="og:url" content="https://ivanmaringarcia.com/the-field.html">
+    <meta property="og:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logotipo de Iván Marín García">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://ivanmaringarcia.com/Imagenes/og-ivan-marin.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="the-field.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="marca-interior.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-GDHJ97QS3Q');
+    </script>
 </head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDHJ97QS3Q"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GDHJ97QS3Q');
-</script>
 
 <body class="interna-body">
 
@@ -42,6 +57,7 @@
             <a href="obras.html" data-es="Obras" data-en="Works">Obras</a>
             <a href="libro.html" data-es="Libro" data-en="Book">Libro</a>
             <a href="charlas.html" data-es="Charlas y entrevistas" data-en="Talks &amp; interviews">Charlas y entrevistas</a>
+            <a href="medios.html" data-es="Prensa y medios" data-en="Press &amp; Media">Prensa y medios</a>
             <a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a>
             <button id="lang-switch" class="lang-btn">EN</button>
         </nav>
@@ -63,8 +79,8 @@
             <article class="member-card">
                 <div class="member-media">
                     <div class="photo-container"><img src="Imagenes/José Manuel Cancela.jpeg" alt="José Manuel Cancela" class="photo"></div>
-                    <div id="video-perfil">
-                        <video controls>
+                    <div class="video-perfil">
+                        <video preload="metadata" controls>
                             <source src="Imagenes/Jose Manuel Cancela.mp4" type="video/mp4">
                             Tu navegador no soporta la reproducción de video.
                         </video>
@@ -75,8 +91,7 @@
                     <span class="role" data-es="Compositor · Música para Cine y Televisión" data-en="Composer · Film & Television Music">Compositor · Música para Cine y Televisión</span>
                     <p class="bio-summary" 
                        data-es="Compositor de música para cine y televisión, ganador de cinco premios Emmy. Originario de Galicia, España, José Manuel Cancela ha desarrollado una trayectoria internacional creando música para películas, documentales y programas de televisión. Su obra combina sensibilidad narrativa y excelencia técnica, aportando identidad sonora a cada proyecto." 
-                       data-en="Composer for film and television and winner of five Emmy Awards. Originally from Galicia, Spain, José Manuel Cancela has built an international career creating music for films, documentaries, and television programs. His work blends narrative sensitivity with technical excellence, giving each project a distinctive sonic identity.">
-                    </p>
+                       data-en="Composer for film and television and winner of five Emmy Awards. Originally from Galicia, Spain, José Manuel Cancela has built an international career creating music for films, documentaries, and television programs. His work blends narrative sensitivity with technical excellence, giving each project a distinctive sonic identity.">Compositor de música para cine y televisión, ganador de cinco premios Emmy. Originario de Galicia, España, José Manuel Cancela ha desarrollado una trayectoria internacional creando música para películas, documentales y programas de televisión. Su obra combina sensibilidad narrativa y excelencia técnica, aportando identidad sonora a cada proyecto.</p>
                     <div class="member-actions">
                         <a href="Imagenes/José Manuel Cancela_ES.pdf" id="cv-cancela" class="btn-cv" target="_blank" data-es="BIOGRAFÍA COMPLETA (ES)" data-en="FULL BIOGRAPHY (EN)">BIOGRAFÍA COMPLETA (ES)</a>
                         <a href="https://josemanuelcancela.com" target="_blank" class="btn-web">
@@ -96,8 +111,7 @@
                     <span class="role" data-es="Guitarra · Educación Musical" data-en="Guitar · Music Education">Guitarra · Educación Musical</span>
                     <p class="bio-summary" 
                        data-es="Director de Rock School Coruña y guitarrista profesional con más de 25 años de experiencia, Miguel Thomas combina una sólida trayectoria artística con una profunda vocación pedagógica. Profesor de guitarra desde 1996, es desde 2021 Examinador Internacional de RSL Awards, acreditado para evaluar titulaciones oficiales en todo el mundo." 
-                       data-en="Director of Rock School Coruña and professional guitarist with more than 25 years of experience, Miguel Thomas combines a solid artistic career with a deep pedagogical vocation. A guitar teacher since 1996, he has been an International Examiner for RSL Awards since 2021, accredited to assess international qualifications worldwide.">
-                    </p>
+                       data-en="Director of Rock School Coruña and professional guitarist with more than 25 years of experience, Miguel Thomas combines a solid artistic career with a deep pedagogical vocation. A guitar teacher since 1996, he has been an International Examiner for RSL Awards since 2021, accredited to assess international qualifications worldwide.">Director de Rock School Coruña y guitarrista profesional con más de 25 años de experiencia, Miguel Thomas combina una sólida trayectoria artística con una profunda vocación pedagógica. Profesor de guitarra desde 1996, es desde 2021 Examinador Internacional de RSL Awards, acreditado para evaluar titulaciones oficiales en todo el mundo.</p>
                     <div class="member-actions">
                         <a href="Imagenes/Miguel Thomas_ES.pdf" id="cv-thomas" class="btn-cv" target="_blank" data-es="BIOGRAFÍA COMPLETA (ES)" data-en="FULL BIOGRAPHY (EN)">BIOGRAFÍA COMPLETA (ES)</a>
                         <a href="https://rockschoolcoruna.com" target="_blank" class="btn-web">
@@ -113,8 +127,8 @@
                         <img src="Imagenes/Kary Regragui.jpeg" alt="Kary Regragui" class="photo">
                     </div>
                     
-                    <div id="video-perfil">
-                        <video controls>
+                    <div class="video-perfil">
+                        <video preload="metadata" controls>
                             <source src="Imagenes/Opera-Theme.mp4" type="video/mp4">
                             Tu navegador no soporta la reproducción de video.
                         </video>
@@ -122,11 +136,10 @@
                 </div>
                 <div class="member-text">
                     <h2>Kary Regragui</h2>
-                    <span class="role" data-es="Piano · Compositor" data-en="Piano · Composer">Piano · Composición</span>
+                    <span class="role" data-es="Piano · Compositor" data-en="Piano · Composer">Piano · Compositor</span>
                     <p class="bio-summary" 
                        data-es="Pianista y compositor con más de 20 años de trayectoria internacional. Tras formarse una década con la concertista francesa Madame Lemoine, Kary Regragui desarrolló una técnica profunda y una versatilidad que une la música clásica con el jazz, el new age y las bandas sonoras. Conocido por crear atmósferas íntimas en hoteles de lujo, destaca por su proyecto de Retratos Musicales y su álbum Healing Journey, donde utiliza el piano como un espacio de introspección y calma emocional." 
-                       data-en="Pianist and composer with over 20 years of international experience. Trained for a decade by French concert pianist Madame Lemoine, Kary Regragui possesses a strong technical foundation and a versatile style that spans classical, jazz, new age, and film music. A specialist in creating intimate atmospheres for luxury resorts, he is the creator of Musical Portraits and the album Healing Journey, exploring music as a tool for inner connection and emotional depth.">
-                    </p>
+                       data-en="Pianist and composer with over 20 years of international experience. Trained for a decade by French concert pianist Madame Lemoine, Kary Regragui possesses a strong technical foundation and a versatile style that spans classical, jazz, new age, and film music. A specialist in creating intimate atmospheres for luxury resorts, he is the creator of Musical Portraits and the album Healing Journey, exploring music as a tool for inner connection and emotional depth.">Pianista y compositor con más de 20 años de trayectoria internacional. Tras formarse una década con la concertista francesa Madame Lemoine, Kary Regragui desarrolló una técnica profunda y una versatilidad que une la música clásica con el jazz, el new age y las bandas sonoras. Conocido por crear atmósferas íntimas en hoteles de lujo, destaca por su proyecto de Retratos Musicales y su álbum Healing Journey, donde utiliza el piano como un espacio de introspección y calma emocional.</p>
                     <div class="member-actions">
                         <a href="Imagenes/Kary Regragui_ES.pdf" id="cv-regragui" class="btn-cv" target="_blank" data-es="BIOGRAFÍA COMPLETA (ES)" data-en="FULL BIOGRAPHY (EN)">BIOGRAFÍA COMPLETA (ES)</a>
                         <a href="https://karymusic.com" target="_blank" class="btn-web">

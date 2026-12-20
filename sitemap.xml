@@ -66,6 +66,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://ivanmaringarcia.com/medios.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ivanmaringarcia.com/obras.html</loc>
     <lastmod>2026-05-01</lastmod>
     <priority>0.4</priority>

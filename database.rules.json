@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "comentarios": {
+      ".read": true,
+      "$id": {
+        ".write": "!data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['user', 'body', 'date'])",
+        "user": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+        "body": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 1000" },
+        "date": { ".validate": "newData.isString() && newData.val().length <= 30" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

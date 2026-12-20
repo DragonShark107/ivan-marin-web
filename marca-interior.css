@@ -6,3 +6,25 @@
     margin-inline-end: .5rem;
     vertical-align: middle;
 }
+
+/* ---- Ajustes para móvil (páginas interiores) ---- */
+@media (max-width: 900px) {
+    /* La cabecera ocupa ~200px en el móvil: se deja de quedar fija
+       para que no tape un cuarto de la pantalla al hacer scroll. */
+    .header-interna { position: relative !important; }
+}
+
+@media (max-width: 600px) {
+    /* En columnas estrechas el texto justificado deja huecos grandes
+       entre palabras; se alinea a la izquierda solo en el móvil. */
+    .texto-detallado p,
+    .resena-texto,
+    .desc-docencia p,
+    .bio-block p,
+    .obra-descripcion,
+    .bio-summary,
+    .book-edition > .book-body-text,
+    .texto-justificado {
+        text-align: left !important;
+    }
+}
